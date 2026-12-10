@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Account, payment or refund question
+    url: https://aichirag.com/help#faq
+    about: Questions about your plan, credits or a payment are answered on aichirag.com or at contact@emmanovadigital.com.
+  - name: Security problem
+    url: https://github.com/remjackus-netizen/voice-chirag/blob/main/SECURITY.md
+    about: Please report security problems privately by email, not in an issue.

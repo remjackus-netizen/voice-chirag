@@ -5,10 +5,37 @@
   "type": "module",
   "main": "index.js",
   "types": "index.d.ts",
-  "bin": { "voice-chirag": "bin/voice-chirag.js" },
-  "files": ["index.js", "index.d.ts", "bin", "README.md", "LICENSE"],
-  "engines": { "node": ">=18" },
-  "keywords": ["tts", "text-to-speech", "hindi", "urdu", "voiceover", "indian languages", "ai voice", "elevenlabs alternative"],
+  "bin": {
+    "voice-chirag": "bin/voice-chirag.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "tts",
+    "text-to-speech",
+    "hindi",
+    "urdu",
+    "voiceover",
+    "indian languages",
+    "ai voice",
+    "elevenlabs alternative"
+  ],
   "homepage": "https://aichirag.com/developers",
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remjackus-netizen/voice-chirag.git",
+    "directory": "js"
+  },
+  "bugs": {
+    "url": "https://github.com/remjackus-netizen/voice-chirag/issues"
+  }
 }

@@ -1,27 +1,36 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/remjackus-netizen/voice-chirag/main/assets/banner.png" alt="Voice Chirag API: commercially licensed AI voiceovers in 14 languages" width="100%">
+<img src="https://raw.githubusercontent.com/remjackus-netizen/voice-chirag/main/assets/logo.png" alt="Voice Chirag logo: a diya whose flame is a sound wave" width="96">
 
-# Voice Chirag SDK
+# Voice Chirag
 
-**Natural, commercially licensed AI voiceovers in Hindi, Urdu and 12 more languages, from one API call.**
-Built in India for creators, edtech, news, audiobooks and voice apps.
+### AI voiceovers in Hindi, Urdu and 12 more languages. Commercially licensed, from one API call.
 
-[Website](https://aichirag.com) · [API docs](https://aichirag.com/developers) · [Get an API key](https://aichirag.com/account#api) · [Pricing](https://aichirag.com/developers#credits) · [Free booklet](https://aichirag.com/pustika/en)
+Natural voices for YouTube, Reels, audiobooks, edtech, news and voice apps. Every clip comes with subtitles and a licence anyone can verify.
 
-**English** · [हिंदी](https://github.com/remjackus-netizen/voice-chirag/blob/main/README.hi.md)
+[Website](https://aichirag.com) · [Get an API key](https://aichirag.com/account#api) · [Quick start](#quick-start) · [API docs](https://aichirag.com/developers) · [Pricing](#pricing) · [Free booklet](https://aichirag.com/pustika/en)
 
-![License: MIT](https://img.shields.io/badge/license-MIT-1D1A47) ![Languages: 14](https://img.shields.io/badge/languages-14-E8932A) ![Free test: 10,000 characters](https://img.shields.io/badge/free%20test-10%2C000%20chars-1D1A47) ![From ₹199](https://img.shields.io/badge/credits-from%20%E2%82%B9199-E8932A)
+**English** · [हिंदी](https://github.com/remjackus-netizen/voice-chirag/blob/main/README.hi.md) · [اردو](https://github.com/remjackus-netizen/voice-chirag/blob/main/README.ur.md) · [বাংলা](https://github.com/remjackus-netizen/voice-chirag/blob/main/README.bn.md) · [मराठी](https://github.com/remjackus-netizen/voice-chirag/blob/main/README.mr.md) · [தமிழ்](https://github.com/remjackus-netizen/voice-chirag/blob/main/README.ta.md) · [తెలుగు](https://github.com/remjackus-netizen/voice-chirag/blob/main/README.te.md) · [ગુજરાતી](https://github.com/remjackus-netizen/voice-chirag/blob/main/README.gu.md) · [ਪੰਜਾਬੀ](https://github.com/remjackus-netizen/voice-chirag/blob/main/README.pa.md) · [ಕನ್ನಡ](https://github.com/remjackus-netizen/voice-chirag/blob/main/README.kn.md) · [മലയാളം](https://github.com/remjackus-netizen/voice-chirag/blob/main/README.ml.md) · [العربية](https://github.com/remjackus-netizen/voice-chirag/blob/main/README.ar.md) · [Español](https://github.com/remjackus-netizen/voice-chirag/blob/main/README.es.md) · [Français](https://github.com/remjackus-netizen/voice-chirag/blob/main/README.fr.md)
+
+[![License: MIT](https://img.shields.io/badge/SDK%20license-MIT-1D1A47)](https://github.com/remjackus-netizen/voice-chirag/blob/main/LICENSE) [![Release](https://img.shields.io/github/v/release/remjackus-netizen/voice-chirag?color=1D1A47&label=release)](https://github.com/remjackus-netizen/voice-chirag/releases) [![Languages](https://img.shields.io/badge/languages-14-E8932A)](#hear-it-first) [![Free test](https://img.shields.io/badge/free%20test-10%2C000%20characters-1D1A47)](https://aichirag.com/account#api) [![Credits from ₹199](https://img.shields.io/badge/credits-from%20%E2%82%B9199-E8932A)](#pricing)
+
+<br>
+
+<a href="https://aichirag.com/studio"><img src="https://raw.githubusercontent.com/remjackus-netizen/voice-chirag/main/assets/studio.jpg" alt="Voice Chirag Studio: 300+ voices in categories, free and premium" width="100%"></a>
+
+<sub>Voice Chirag Studio on aichirag.com · the same voices you get through the API</sub>
+
+<br><br>
+
+[![Get API key](https://img.shields.io/badge/GET%20API%20KEY-E8932A?style=for-the-badge&logoColor=white)](https://aichirag.com/account#api) [![Quick start](https://img.shields.io/badge/QUICK%20START-1D1A47?style=for-the-badge)](#quick-start) [![Try the Studio](https://img.shields.io/badge/TRY%20THE%20STUDIO%20FREE-1D1A47?style=for-the-badge)](https://aichirag.com/studio) [![API docs](https://img.shields.io/badge/API%20DOCS-1D1A47?style=for-the-badge)](https://aichirag.com/developers)
 
 </div>
 
----
-
 ## Hear it first
 
-Every sample below was made with the API, unedited. Free voices cost 1x; premium voices cost 3x characters.
+Every sample was made with the API and left unedited. Free voices cost 1x; premium voices use 3x characters.
 
-| Language | Voice | Tier | Sample | `lang` · `voice` |
+| Language | Voice | Tier | Listen | `lang` · `voice` |
 |---|---|---|---|---|
 | हिंदी · Hindi | Voice Chirag | Free (1x) | [▶ listen](https://raw.githubusercontent.com/remjackus-netizen/voice-chirag/main/assets/samples/hi-chirag-default.mp3) | `hi` · `chirag-default` |
 | हिंदी · Hindi | Roopa, narration | Premium (3x) | [▶ listen](https://raw.githubusercontent.com/remjackus-netizen/voice-chirag/main/assets/samples/hi-roopa_hi_narration.mp3) | `hi` · `roopa_hi_narration` |
@@ -40,28 +49,56 @@ Every sample below was made with the API, unedited. Free voices cost 1x; premium
 | Español | Lucía | Free (1x) | [▶ listen](https://raw.githubusercontent.com/remjackus-netizen/voice-chirag/main/assets/samples/es-es-ES-Wavenet-F.mp3) | `es` · `es-ES-Wavenet-F` |
 | Français | Luca | Free (1x) | [▶ listen](https://raw.githubusercontent.com/remjackus-netizen/voice-chirag/main/assets/samples/fr-fr-FR-Wavenet-G.mp3) | `fr` · `fr-FR-Wavenet-G` |
 
-More than 300 voices: `npx voice-chirag voices --lang hi` lists them, with Documentary, News, devotional, kids, suspense and ads styles.
+More than 300 voices in Documentary, News, devotional, kids, suspense, podcast and ads styles: `npx voice-chirag voices --lang hi` lists them.
+
+## What you can do
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://aichirag.com/studio"><img src="https://raw.githubusercontent.com/remjackus-netizen/voice-chirag/main/assets/studio.jpg" alt="Voice library with categories"></a><br><b><a href="https://aichirag.com/studio">Pick from 300+ voices</a></b><br>Free and premium voices in 14 languages, sorted by style, each with a preview.</td>
+<td width="50%" valign="top"><a href="https://aichirag.com/help#tags"><img src="https://raw.githubusercontent.com/remjackus-netizen/voice-chirag/main/assets/tags.jpg" alt="Script tags and auto tags"></a><br><b><a href="https://aichirag.com/help#tags">Direct the voice with tags</a></b><br>Pauses, pace, mood and voice changes inside the script, or let AI add the tags without changing your words.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://aichirag.com/verify"><img src="https://raw.githubusercontent.com/remjackus-netizen/voice-chirag/main/assets/verify.jpg" alt="Licence verification page"></a><br><b><a href="https://aichirag.com/verify">Prove you have the licence</a></b><br>Every clip gets a licence id like <code>ACH-XXXX-XXXX</code> that anyone, including YouTube or a client, can check.</td>
+<td width="50%" valign="top"><a href="https://aichirag.com/developers#credits"><img src="https://raw.githubusercontent.com/remjackus-netizen/voice-chirag/main/assets/developers.jpg" alt="API credit packs"></a><br><b><a href="https://aichirag.com/developers#credits">Pay only for what you use</a></b><br>One-time credit packs in rupees (UPI, card, netbanking) or dollars (PayPal). No monthly plan needed.</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More screenshots</b>: mobile Studio, free booklet, trends, home page</summary>
+<br>
+<table>
+<tr>
+<td width="30%" valign="top"><img src="https://raw.githubusercontent.com/remjackus-netizen/voice-chirag/main/assets/mobile.jpg" alt="Voice Chirag Studio on a phone"><br><sub>Studio on a phone</sub></td>
+<td width="70%" valign="top"><img src="https://raw.githubusercontent.com/remjackus-netizen/voice-chirag/main/assets/booklet.jpg" alt="Free AI Chirag booklet"><br><sub>Free booklet in 14 languages, with PDFs</sub><br><br><img src="https://raw.githubusercontent.com/remjackus-netizen/voice-chirag/main/assets/trends.jpg" alt="Today's YouTube trends with AI video ideas"><br><sub>Today's YouTube India trends with AI video ideas</sub></td>
+</tr>
+</table>
+<img src="https://raw.githubusercontent.com/remjackus-netizen/voice-chirag/main/assets/home.jpg" alt="aichirag.com home page" width="100%"><br><sub>aichirag.com</sub>
+</details>
 
 ## Why Voice Chirag
 
 | | Voice Chirag API | Typical global TTS |
 |---|---|---|
-| Indian languages | Hindi, Urdu, Bengali, Marathi, Tamil, Telugu, Gujarati, Punjabi, Kannada, Malayalam, each with male and female free voices | Hindi at best, few Indian voices |
+| Indian languages | Hindi, Urdu, Bengali, Marathi, Tamil, Telugu, Gujarati, Punjabi, Kannada, Malayalam, each with free male and female voices | Hindi at best, few Indian voices |
 | Price | Pay as you go from **₹1.43 per 1,000 characters** (about one minute), no monthly plan | Monthly plans, priced in dollars |
-| Licence | Commercial use included; every clip gets a licence id anyone can verify at aichirag.com/verify | Varies by plan |
+| Licence | Commercial use included; every clip gets a licence id anyone can verify | Depends on the plan |
 | Subtitles | SRT in the right script with every clip | Usually extra work |
 | Script control | Tags such as `[रुकें 2]` (pause), `[धीरे]` (slower), `[जोश में]` (excited), `[आवाज़: …]` (switch voice) | Varies |
 | Payment | UPI, cards, netbanking (₹) or PayPal ($) | Cards in dollars |
 
 ## Quick start
 
-**1. Get a key.** Sign in at [aichirag.com](https://aichirag.com) with Google, open **My account → Developers API**, create a key. Your first key gets **10,000 free characters**. Keep the key on your server, never in browser or app code.
+**1. Get a key.** Sign in at [aichirag.com](https://aichirag.com) with Google, open **My account → Developers API** and create a key. Your first key comes with **10,000 free characters**. Keep the key on your server, never in browser or app code.
 
 ```bash
 export AICHIRAG_KEY=ach_live_...
 ```
 
-**2. Command line** (Node 18+, nothing to install)
+**2. Pick how you want to call it.**
+
+<details open>
+<summary><b>Command line</b> · Node 18+, nothing to install</summary>
 
 ```bash
 npx voice-chirag "नमस्ते दोस्तों! आज की कहानी शुरू करते हैं।" --lang hi -o hello.mp3
@@ -69,8 +106,10 @@ npx voice-chirag --file story.txt --lang ur -o story.mp3     # also writes story
 npx voice-chirag voices --lang ta
 npx voice-chirag usage
 ```
+</details>
 
-**3. JavaScript / TypeScript** (Node, Deno, Bun, Cloudflare Workers)
+<details>
+<summary><b>JavaScript / TypeScript</b> · Node, Deno, Bun, Cloudflare Workers</summary>
 
 ```js
 import { VoiceChirag } from 'voice-chirag';
@@ -79,8 +118,10 @@ const vc = new VoiceChirag(); // reads AICHIRAG_KEY
 const { clip, audio, srt } = await vc.speak({ text: 'आज का मौसम सुहाना है।', lang: 'hi', voice: 'hi-IN-Wavenet-D' });
 console.log(clip.url, clip.id, clip.remainingChars);
 ```
+</details>
 
-**4. Python**
+<details>
+<summary><b>Python</b> · 3.8+, needs only <code>requests</code></summary>
 
 ```python
 from voice_chirag import VoiceChirag
@@ -90,7 +131,11 @@ clip = vc.save("آج کی کہانی شروع کرتے ہیں۔", "urdu.mp3", la
 print(clip["id"], clip["remainingChars"])
 ```
 
-**5. Plain HTTP**
+Turn a whole book into chapter MP3s with subtitles: [`examples/audiobook.py`](https://github.com/remjackus-netizen/voice-chirag/blob/main/examples/audiobook.py).
+</details>
+
+<details>
+<summary><b>Plain HTTP</b> · any language, n8n, Make, Zapier</summary>
 
 ```bash
 curl -X POST https://aichirag.com/api/v1/tts \
@@ -98,22 +143,22 @@ curl -X POST https://aichirag.com/api/v1/tts \
   -d '{"text": "नमस्ते दोस्तों!", "lang": "hi"}'
 ```
 
+The reply holds the audio URL, the SRT, the licence id and the characters left. Every field and error: [aichirag.com/developers](https://aichirag.com/developers).
+</details>
+
+<details>
+<summary><b>No code</b> · in the browser</summary>
+
+Open [Voice Chirag Studio](https://aichirag.com/studio), sign in with Google and make 30 minutes of voice a month for free. Long scripts and whole books go through **Chapters** in the Studio.
+</details>
+
 ## What you can build
 
 - **YouTube and Reels voiceovers** in the viewer's own language, with subtitles ready to upload.
-- **Audiobooks**: [`examples/audiobook.py`](https://github.com/remjackus-netizen/voice-chirag/blob/main/examples/audiobook.py) turns a book into chapter MP3s with subtitles.
-- **Edtech and news**: lessons and bulletins in 10 Indian languages from the same script pipeline.
-- **WhatsApp bots, IVR and voice apps**: short replies in Hindi, Urdu or Tamil, billed per character.
-- **Video automation**: n8n, Make or your own pipeline calling one HTTP endpoint.
-
-## See the Studio
-
-<table>
-<tr>
-<td width="50%"><img src="https://raw.githubusercontent.com/remjackus-netizen/voice-chirag/main/assets/studio.png" alt="Voice Chirag Studio: voice categories and library"><br><sub>Voice Chirag Studio: 300+ voices in categories, free and premium</sub></td>
-<td width="50%"><img src="https://raw.githubusercontent.com/remjackus-netizen/voice-chirag/main/assets/booklet.png" alt="Free AI Chirag booklet in 14 languages"><br><sub>Free booklet: every feature, in 14 languages, with PDFs</sub></td>
-</tr>
-</table>
+- **Audiobooks and stories**, chapter by chapter, with a narrator and character voices.
+- **Edtech lessons and news bulletins** in 10 Indian languages from one script pipeline.
+- **WhatsApp bots, IVR and voice apps** with short replies in Hindi, Urdu or Tamil, billed per character.
+- **Video automation** in n8n, Make or your own code, calling one HTTP endpoint.
 
 ## Pricing
 
@@ -123,21 +168,36 @@ curl -X POST https://aichirag.com/api/v1/tts \
 | 6 lakh characters (about 600 minutes) | ₹999 | $14 | ₹1.67 |
 | 35 lakh characters (about 3,500 minutes) | ₹4,999 | $69 | ₹1.43 |
 
-Or use the minutes of a Voice Chirag plan (Starter ₹199, Creator ₹499, Pro ₹1,499 per 30 days). Credits are used first. Current prices always at [aichirag.com/developers](https://aichirag.com/developers#credits).
+You can also use the minutes of a Voice Chirag plan; credits are used first. The price shown is the full amount, with no tax added. Current prices are always at [aichirag.com/developers](https://aichirag.com/developers#credits).
 
-## Docs
+## Documentation
 
 | You want to | Start here |
 |---|---|
-| Every field, reply and error | [aichirag.com/developers](https://aichirag.com/developers) |
-| Script tags (pauses, pace, mood, voice changes) | [Guide: tags](https://aichirag.com/help#tags) |
+| See every field, reply and error | [API docs](https://aichirag.com/developers) |
+| Use pauses, pace, mood and voice changes | [Script tags guide](https://aichirag.com/help#tags) |
 | Check a licence | [aichirag.com/verify](https://aichirag.com/verify) |
-| Try voices without code | [Voice Chirag Studio](https://aichirag.com/studio), 30 free minutes a month |
+| Learn every feature in your language | [Free booklet, 14 languages](https://aichirag.com/pustika/en) |
+| Report a bug or ask for a feature | [Issues](https://github.com/remjackus-netizen/voice-chirag/issues) · [Contributing](https://github.com/remjackus-netizen/voice-chirag/blob/main/CONTRIBUTING.md) |
+| Report a security problem | [Security policy](https://github.com/remjackus-netizen/voice-chirag/blob/main/SECURITY.md) |
+| See what changed | [Changelog](https://github.com/remjackus-netizen/voice-chirag/blob/main/CHANGELOG.md) |
 
-## Rules
+## Earn with Voice Chirag
 
-The same [terms](https://aichirag.com/terms) apply as in the Studio: no impersonating real people, no deceptive, sexual or illegal content, and no reselling the API under your own name. Voice cloning is only offered in the Studio, after a spoken consent check.
+- **[Chirag Partners](https://aichirag.com/partners):** every account gets a referral link and earns commission on the plans and credits it brings.
+- **[Chirag Ambassador](https://aichirag.com/ambassador):** creators who promote Voice Chirag earn 35% and a free Creator plan for each verified month of promotion.
+- **[Earn with your voice](https://aichirag.com/earn):** record your voice with consent, publish it in the Community Library and earn each time paid users use it.
 
-## Licence
+Made a tutorial or a video with Voice Chirag? [Open an issue](https://github.com/remjackus-netizen/voice-chirag/issues/new?template=showcase.md) and we will add it here.
 
-This SDK is MIT licensed. The voices themselves are a paid service of [AI Chirag](https://aichirag.com), run by Emmanova Digital, India. Questions: contact@emmanovadigital.com
+## More from AI Chirag
+
+- **[Trends](https://aichirag.com/trends):** what India is watching on YouTube today, with AI video ideas.
+- **[Channel check](https://aichirag.com/grow):** your channel's progress towards monetisation, with advice.
+- **[Free booklet](https://aichirag.com/pustika/en):** every feature explained, in 14 languages.
+
+## Licence and responsible use
+
+This SDK is [MIT licensed](https://github.com/remjackus-netizen/voice-chirag/blob/main/LICENSE). The voices are a paid service of [AI Chirag](https://aichirag.com), run by Emmanova Digital, India, under its [terms](https://aichirag.com/terms). Generated audio may be used commercially under those terms; free-plan audio needs the credit line "Voice: Voice Chirag — aichirag.com".
+
+You may not use Voice Chirag to impersonate a real person, to deceive or defraud anyone, or for sexual, hateful or illegal content, and you may not resell the API under your own name. Voice cloning is offered only in the Studio, after a spoken consent check, and the voices of well-known public figures are blocked. Accounts that break these rules are closed. Questions: contact@emmanovadigital.com
