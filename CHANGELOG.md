@@ -6,6 +6,7 @@
 - New: `toSrt()`, `toVtt()`, `splitCues()` and `timeCues()` make subtitles from a script and the length of the audio.
 - Command line: `voice-chirag prep` and `voice-chirag srt` (JavaScript), `python -m voice_chirag prep|srt` (Python). No API key needed.
 - JavaScript and Python share one test file (`tests/cases.json`), run on every push.
+- Python 3.10 or newer is now required (the version GitHub still tests on).
 
 ## 0.1.1 · December 2026
 

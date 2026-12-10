@@ -129,7 +129,7 @@ console.log(clip.url, clip.id, clip.remainingChars);
 </details>
 
 <details>
-<summary><b>Python</b> · 3.8+, <code>requests</code> മാത്രം മതി</summary>
+<summary><b>Python</b> · 3.10+, <code>requests</code> മാത്രം മതി</summary>
 
 ```python
 from voice_chirag import VoiceChirag
