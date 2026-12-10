@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 · December 2026
+
+- Releases now publish to npm through trusted publishing (no stored token) and carry provenance.
+- Release workflow uses current GitHub Actions (Node 24).
+
 ## 0.1.0 · December 2026
 
 - First public release of the Voice Chirag SDK.

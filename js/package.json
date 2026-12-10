@@ -1,6 +1,6 @@
 {
   "name": "voice-chirag",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Official client for the Voice Chirag text-to-speech API: commercially licensed AI voiceovers in Hindi, Urdu, English and 11 more languages.",
   "type": "module",
   "main": "index.js",
