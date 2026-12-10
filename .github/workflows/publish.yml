@@ -1,5 +1,5 @@
 # Publishes the JS client to npm and the Python client to PyPI when a GitHub release is published.
-# npm: needs the repository secret NPM_TOKEN (an npm "granular" automation token).
+# npm: first release uses the repository secret NPM_TOKEN (short-lived granular token); after that, npm trusted publishing (no secret).
 # PyPI: uses trusted publishing (no secret); add this repo and workflow "publish.yml" as a trusted publisher on pypi.org.
 name: Publish
 on:
@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 20, registry-url: 'https://registry.npmjs.org' }
+        with: { node-version: 24, registry-url: 'https://registry.npmjs.org' }
       - run: npm publish --provenance --access public
         working-directory: js
         env: { NODE_AUTH_TOKEN: '${{ secrets.NPM_TOKEN }}' }
