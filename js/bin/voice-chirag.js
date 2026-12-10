@@ -15,7 +15,7 @@ try {
   if (!args.length || args.includes('-h') || args.includes('--help')) { console.log(help); process.exit(0); }
   const vc = new VoiceChirag();
   const lang = opt('lang', 'l') ?? 'hi';
-  if (args[0] === 'voices') { const v = await vc.voices(lang); for (const x of v.items) console.log(`${x.id}\t${x.name}\t${x.style}\t${x.minutesMultiplier}x`); process.exit(0); }
+  if (args[0] === 'voices') { const v = await vc.voices(lang); for (const x of v.voices) console.log(`${x.id}\t${x.name}\t${x.style}\t${x.minutesMultiplier}x`); process.exit(0); }
   if (args[0] === 'usage') { console.log(JSON.stringify(await vc.usage(), null, 2)); process.exit(0); }
   const file = opt('file', 'f'), out = opt('out', 'o'), voice = opt('voice', 'v'), speed = opt('speed', 's');
   const text = file ? await readFile(file, 'utf8') : args.join(' ');

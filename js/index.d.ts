@@ -4,7 +4,7 @@ export class VoiceChiragError extends Error { status: number; body: unknown }
 export class VoiceChirag {
   constructor(opts?: { apiKey?: string; baseUrl?: string });
   tts(opts: TtsOptions): Promise<Clip>;
-  voices(lang?: string): Promise<{ lang: string; items: Array<{ id: string; name: string; style: string; category: string; minutesMultiplier: number; gender?: 'f' | 'm' }> }>;
+  voices(lang?: string): Promise<{ voices: Array<{ id: string; lang: string; name: string; style: string; category: string; premium: boolean; minutesMultiplier: number; gender: 'f' | 'm' | null }> }>;
   usage(): Promise<Record<string, unknown> & { credits: number }>;
   speak(opts: TtsOptions): Promise<{ clip: Clip; audio: Uint8Array; srt: string | null }>;
 }
