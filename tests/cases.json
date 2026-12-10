@@ -1,0 +1,505 @@
+{
+ "prepare": [
+  {
+   "lang": "hi",
+   "input": "आज 15/08/2026 को 10:30 बजे ₹1,50,000 का GST भरना है।",
+   "output": "आज पंद्रह अगस्त दो हज़ार छब्बीस को दस बजकर तीस मिनट एक लाख पचास हज़ार रुपये का जी एस टी भरना है।"
+  },
+  {
+   "lang": "hi",
+   "input": "कीमत ₹10.50 है, छूट 12.5% और दूरी 5 km है।",
+   "output": "कीमत दस रुपये पचास पैसे है, छूट बारह दशमलव पाँच प्रतिशत और दूरी पाँच किलोमीटर है।"
+  },
+  {
+   "lang": "hi",
+   "input": "सन 1947 में देश आज़ाद हुआ। 2020-2025 के बीच 5G आया।",
+   "output": "सन उन्नीस सौ सैंतालीस में देश आज़ाद हुआ। दो हज़ार बीस से दो हज़ार पच्चीस के बीच पाँच जी आया।"
+  },
+  {
+   "lang": "hi",
+   "input": "मेरा नंबर 9876543210 है, या +91 98765 43210 पर call करें।",
+   "output": "मेरा नंबर नौ आठ सात छह पाँच चार तीन दो एक शून्य है, या नौ एक नौ आठ सात छह पाँच चार तीन दो एक शून्य पर call करें।"
+  },
+  {
+   "lang": "hi",
+   "input": "Dr. शर्मा ने कहा कि ISRO और AI का भविष्य उज्ज्वल है 🚀 #Science",
+   "output": "डॉक्टर शर्मा ने कहा कि इसरो और ए आई का भविष्य उज्ज्वल है Science"
+  },
+  {
+   "lang": "hi",
+   "input": "वेबसाइट https://aichirag.com/studio पर जाएँ, पेज 10-12 पढ़ें। तापमान 37°C है।",
+   "output": "वेबसाइट aichirag डॉट com पर जाएँ, पेज दस से बारह पढ़ें। तापमान सैंतीस डिग्री सेल्सियस है।"
+  },
+  {
+   "lang": "hi",
+   "input": "1 रुपये, 2,500 लोग, 3.14, 0, 100, 101, 1000000 और 99,99,99,999।",
+   "output": "एक रुपया, दो हज़ार पाँच सौ लोग, तीन दशमलव एक चार, शून्य, एक सौ, एक सौ एक, दस लाख और निन्यानवे करोड़ निन्यानवे लाख निन्यानवे हज़ार नौ सौ निन्यानवे।"
+  },
+  {
+   "lang": "hi",
+   "input": "सुबह 9:00 बजे, शाम 6 बजे, ट्रेन 120 km/h पर, १२५ लोग।",
+   "output": "सुबह नौ बजे, शाम छह बजे, ट्रेन एक सौ बीस किलोमीटर प्रति घंटा पर, एक सौ पच्चीस लोग।"
+  },
+  {
+   "lang": "hi",
+   "input": "अगस्त 1947 में, Mr. वर्मा और Ms. खान ने 3 APIs बनाए।",
+   "output": "अगस्त उन्नीस सौ सैंतालीस में, मिस्टर वर्मा और मिस खान ने तीन ए पी आई बनाए।"
+  },
+  {
+   "lang": "hi",
+   "input": "मेरा email ram.kumar@example.co.in है & फ़ोन बंद है।",
+   "output": "मेरा email ram डॉट kumar एट example डॉट co डॉट in है और फ़ोन बंद है।"
+  },
+  {
+   "lang": "ur",
+   "input": "آج 15/08/2026 کو 10:30 بجے ₹1,500 کا بل اور 25% چھوٹ۔",
+   "output": "آج پندرہ اگست دو ہزار چھبیس کو دس بج کر تیس منٹ ایک ہزار پانچ سو روپے کا بل اور پچیس فیصد چھوٹ۔"
+  },
+  {
+   "lang": "ur",
+   "input": "سال 1947 میں UPI نہیں تھا۔ ۱۲۳ لوگ آئے۔",
+   "output": "سال انیس سو سینتالیس میں یو پی آئی نہیں تھا۔ ایک سو تئیس لوگ آئے۔"
+  },
+  {
+   "lang": "ur",
+   "input": "Dr. احمد نے 5 km دور 37°C میں 9:00 بجے NASA کی بات کی۔",
+   "output": "ڈاکٹر احمد نے پانچ کلومیٹر دور سینتیس ڈگری سیلسیس میں نو بجے ناسا کی بات کی۔"
+  },
+  {
+   "lang": "en",
+   "input": "On 15/08/2026 at 10:05 we paid ₹1,50,000 and got 12.5% off, 5 km away.",
+   "output": "On August fifteen, twenty twenty-six at ten oh five we paid one lakh fifty thousand rupees and got twelve point five percent off, five kilometres away."
+  },
+  {
+   "lang": "en",
+   "input": "Founded in 1999, by 2026 it had 2,500 users. Call 9876543210.",
+   "output": "Founded in nineteen ninety-nine, by twenty twenty-six it had two thousand five hundred users. Call nine eight seven six five four three two one zero."
+  },
+  {
+   "lang": "en",
+   "input": "Dr. Rao spent $20.99 at 7:00 o'clock, pages 3-7.",
+   "output": "Doctor Rao spent twenty dollars ninety-nine cents at seven o'clock, pages three to seven."
+  },
+  {
+   "lang": "en",
+   "input": "The 1,500,000 views",
+   "opts": {
+    "system": "international"
+   },
+   "output": "The one million five hundred thousand views"
+  },
+  {
+   "lang": "hi",
+   "input": "AI Chirag पर आइए",
+   "opts": {
+    "dict": {
+     "AI Chirag": "एआई चिराग़"
+    }
+   },
+   "output": "एआई चिराग़ पर आइए"
+  },
+  {
+   "lang": "hi",
+   "input": "बजट ₹2.5 लाख नहीं ₹2,50,000 है, और 9:00 बजे मीटिंग।",
+   "output": "बजट दो दशमलव पाँच लाख रुपये नहीं दो लाख पचास हज़ार रुपये है, और नौ बजे मीटिंग।"
+  },
+  {
+   "lang": "en",
+   "input": "A $3 million deal and ₹1.2 crore profit.",
+   "output": "A three million dollars deal and one point two crore rupees profit."
+  },
+  {
+   "lang": "ur",
+   "input": "₹5 لاکھ کا قرض",
+   "output": "پانچ لاکھ روپے کا قرض"
+  }
+ ],
+ "numbers": [
+  {
+   "lang": "hi",
+   "n": 0,
+   "output": "शून्य"
+  },
+  {
+   "lang": "hi",
+   "n": 7,
+   "output": "सात"
+  },
+  {
+   "lang": "hi",
+   "n": 19,
+   "output": "उन्नीस"
+  },
+  {
+   "lang": "hi",
+   "n": 21,
+   "output": "इक्कीस"
+  },
+  {
+   "lang": "hi",
+   "n": 47,
+   "output": "सैंतालीस"
+  },
+  {
+   "lang": "hi",
+   "n": 99,
+   "output": "निन्यानवे"
+  },
+  {
+   "lang": "hi",
+   "n": 100,
+   "output": "एक सौ"
+  },
+  {
+   "lang": "hi",
+   "n": 105,
+   "output": "एक सौ पाँच"
+  },
+  {
+   "lang": "hi",
+   "n": 999,
+   "output": "नौ सौ निन्यानवे"
+  },
+  {
+   "lang": "hi",
+   "n": 1000,
+   "output": "एक हज़ार"
+  },
+  {
+   "lang": "hi",
+   "n": 1001,
+   "output": "एक हज़ार एक"
+  },
+  {
+   "lang": "hi",
+   "n": 12345,
+   "output": "बारह हज़ार तीन सौ पैंतालीस"
+  },
+  {
+   "lang": "hi",
+   "n": 100000,
+   "output": "एक लाख"
+  },
+  {
+   "lang": "hi",
+   "n": 250000,
+   "output": "दो लाख पचास हज़ार"
+  },
+  {
+   "lang": "hi",
+   "n": 1234567,
+   "output": "बारह लाख चौंतीस हज़ार पाँच सौ सड़सठ"
+  },
+  {
+   "lang": "hi",
+   "n": 10000000,
+   "output": "एक करोड़"
+  },
+  {
+   "lang": "hi",
+   "n": 987654321,
+   "output": "अट्ठानवे करोड़ छिहत्तर लाख चौवन हज़ार तीन सौ इक्कीस"
+  },
+  {
+   "lang": "hi",
+   "n": 1000000000,
+   "output": "एक अरब"
+  },
+  {
+   "lang": "ur",
+   "n": 0,
+   "output": "صفر"
+  },
+  {
+   "lang": "ur",
+   "n": 7,
+   "output": "سات"
+  },
+  {
+   "lang": "ur",
+   "n": 19,
+   "output": "انیس"
+  },
+  {
+   "lang": "ur",
+   "n": 21,
+   "output": "اکیس"
+  },
+  {
+   "lang": "ur",
+   "n": 47,
+   "output": "سینتالیس"
+  },
+  {
+   "lang": "ur",
+   "n": 99,
+   "output": "ننانوے"
+  },
+  {
+   "lang": "ur",
+   "n": 100,
+   "output": "ایک سو"
+  },
+  {
+   "lang": "ur",
+   "n": 105,
+   "output": "ایک سو پانچ"
+  },
+  {
+   "lang": "ur",
+   "n": 999,
+   "output": "نو سو ننانوے"
+  },
+  {
+   "lang": "ur",
+   "n": 1000,
+   "output": "ایک ہزار"
+  },
+  {
+   "lang": "ur",
+   "n": 1001,
+   "output": "ایک ہزار ایک"
+  },
+  {
+   "lang": "ur",
+   "n": 12345,
+   "output": "بارہ ہزار تین سو پینتالیس"
+  },
+  {
+   "lang": "ur",
+   "n": 100000,
+   "output": "ایک لاکھ"
+  },
+  {
+   "lang": "ur",
+   "n": 250000,
+   "output": "دو لاکھ پچاس ہزار"
+  },
+  {
+   "lang": "ur",
+   "n": 1234567,
+   "output": "بارہ لاکھ چونتیس ہزار پانچ سو سڑسٹھ"
+  },
+  {
+   "lang": "ur",
+   "n": 10000000,
+   "output": "ایک کروڑ"
+  },
+  {
+   "lang": "ur",
+   "n": 987654321,
+   "output": "اٹھانوے کروڑ چھہتر لاکھ چوون ہزار تین سو اکیس"
+  },
+  {
+   "lang": "ur",
+   "n": 1000000000,
+   "output": "ایک ارب"
+  },
+  {
+   "lang": "en",
+   "n": 0,
+   "output": "zero"
+  },
+  {
+   "lang": "en",
+   "n": 7,
+   "output": "seven"
+  },
+  {
+   "lang": "en",
+   "n": 19,
+   "output": "nineteen"
+  },
+  {
+   "lang": "en",
+   "n": 21,
+   "output": "twenty-one"
+  },
+  {
+   "lang": "en",
+   "n": 47,
+   "output": "forty-seven"
+  },
+  {
+   "lang": "en",
+   "n": 99,
+   "output": "ninety-nine"
+  },
+  {
+   "lang": "en",
+   "n": 100,
+   "output": "one hundred"
+  },
+  {
+   "lang": "en",
+   "n": 105,
+   "output": "one hundred five"
+  },
+  {
+   "lang": "en",
+   "n": 999,
+   "output": "nine hundred ninety-nine"
+  },
+  {
+   "lang": "en",
+   "n": 1000,
+   "output": "one thousand"
+  },
+  {
+   "lang": "en",
+   "n": 1001,
+   "output": "one thousand one"
+  },
+  {
+   "lang": "en",
+   "n": 12345,
+   "output": "twelve thousand three hundred forty-five"
+  },
+  {
+   "lang": "en",
+   "n": 100000,
+   "output": "one lakh"
+  },
+  {
+   "lang": "en",
+   "n": 250000,
+   "output": "two lakh fifty thousand"
+  },
+  {
+   "lang": "en",
+   "n": 1234567,
+   "output": "twelve lakh thirty-four thousand five hundred sixty-seven"
+  },
+  {
+   "lang": "en",
+   "n": 10000000,
+   "output": "one crore"
+  },
+  {
+   "lang": "en",
+   "n": 987654321,
+   "output": "ninety-eight crore seventy-six lakh fifty-four thousand three hundred twenty-one"
+  },
+  {
+   "lang": "en",
+   "n": 1000000000,
+   "output": "one hundred crore"
+  }
+ ],
+ "years": [
+  {
+   "lang": "hi",
+   "y": 1857,
+   "output": "अठारह सौ सत्तावन"
+  },
+  {
+   "lang": "hi",
+   "y": 1900,
+   "output": "उन्नीस सौ"
+  },
+  {
+   "lang": "hi",
+   "y": 1947,
+   "output": "उन्नीस सौ सैंतालीस"
+  },
+  {
+   "lang": "hi",
+   "y": 2000,
+   "output": "दो हज़ार"
+  },
+  {
+   "lang": "hi",
+   "y": 2005,
+   "output": "दो हज़ार पाँच"
+  },
+  {
+   "lang": "hi",
+   "y": 2026,
+   "output": "दो हज़ार छब्बीस"
+  },
+  {
+   "lang": "hi",
+   "y": 2100,
+   "output": "दो हज़ार एक सौ"
+  },
+  {
+   "lang": "ur",
+   "y": 1857,
+   "output": "اٹھارہ سو ستاون"
+  },
+  {
+   "lang": "ur",
+   "y": 1900,
+   "output": "انیس سو"
+  },
+  {
+   "lang": "ur",
+   "y": 1947,
+   "output": "انیس سو سینتالیس"
+  },
+  {
+   "lang": "ur",
+   "y": 2000,
+   "output": "دو ہزار"
+  },
+  {
+   "lang": "ur",
+   "y": 2005,
+   "output": "دو ہزار پانچ"
+  },
+  {
+   "lang": "ur",
+   "y": 2026,
+   "output": "دو ہزار چھبیس"
+  },
+  {
+   "lang": "ur",
+   "y": 2100,
+   "output": "دو ہزار ایک سو"
+  },
+  {
+   "lang": "en",
+   "y": 1857,
+   "output": "eighteen fifty-seven"
+  },
+  {
+   "lang": "en",
+   "y": 1900,
+   "output": "nineteen hundred"
+  },
+  {
+   "lang": "en",
+   "y": 1947,
+   "output": "nineteen forty-seven"
+  },
+  {
+   "lang": "en",
+   "y": 2000,
+   "output": "two thousand"
+  },
+  {
+   "lang": "en",
+   "y": 2005,
+   "output": "two thousand five"
+  },
+  {
+   "lang": "en",
+   "y": 2026,
+   "output": "twenty twenty-six"
+  },
+  {
+   "lang": "en",
+   "y": 2100,
+   "output": "twenty-one hundred"
+  }
+ ],
+ "srt": [
+  {
+   "input": "नमस्ते दोस्तों! आज के वीडियो में हम जानेंगे कि छोटे से गाँव से निकला एक ब्रांड पूरे देश में कैसे छा गया। यह कहानी है मेहनत, भरोसे और सही समय पर लिए गए फ़ैसलों की।",
+   "opts": {
+    "duration": 12.4
+   },
+   "output": "1\n00:00:00,000 --> 00:00:01,180\nनमस्ते दोस्तों!\n\n2\n00:00:01,300 --> 00:00:04,780\nआज के वीडियो में हम\nजानेंगे कि छोटे से गाँव से\n\n3\n00:00:04,900 --> 00:00:07,980\nनिकला एक ब्रांड पूरे देश में कैसे छा गया।\n\n4\n00:00:08,100 --> 00:00:12,400\nयह कहानी है मेहनत, भरोसे और\nसही समय पर लिए गए फ़ैसलों की।\n"
+  }
+ ]
+}

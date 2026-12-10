@@ -1,7 +1,7 @@
 {
   "name": "voice-chirag",
-  "version": "0.1.1",
-  "description": "Official client for the Voice Chirag text-to-speech API: commercially licensed AI voiceovers in Hindi, Urdu, English and 11 more languages.",
+  "version": "0.2.0",
+  "description": "Voice Chirag TTS API client, plus offline helpers for any TTS engine: speakable Hindi, Urdu and Indian English text (numbers, money, dates, acronyms) and SRT/VTT subtitles.",
   "type": "module",
   "main": "index.js",
   "types": "index.d.ts",
@@ -11,6 +11,7 @@
   "files": [
     "index.js",
     "index.d.ts",
+    "text.js",
     "bin",
     "README.md",
     "LICENSE"
@@ -25,6 +26,13 @@
     "urdu",
     "voiceover",
     "indian languages",
+    "text normalization",
+    "number to words",
+    "hindi numbers",
+    "urdu numbers",
+    "srt",
+    "subtitles",
+    "lakh crore",
     "ai voice",
     "elevenlabs alternative"
   ],
@@ -37,5 +45,19 @@
   },
   "bugs": {
     "url": "https://github.com/remjackus-netizen/voice-chirag/issues"
+  },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./text": {
+      "types": "./index.d.ts",
+      "default": "./text.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "test": "node ../tests/test.mjs"
   }
 }

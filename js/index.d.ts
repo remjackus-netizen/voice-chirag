@@ -8,4 +8,15 @@ export class VoiceChirag {
   usage(): Promise<Record<string, unknown> & { credits: number }>;
   speak(opts: TtsOptions): Promise<{ clip: Clip; audio: Uint8Array; srt: string | null }>;
 }
+export interface PrepareOptions { dict?: Record<string, string>; dateOrder?: 'dmy' | 'mdy'; system?: 'indian' | 'international'; emoji?: boolean; acronyms?: boolean }
+export interface CueOptions { duration?: number; cps?: number; gap?: number; maxChars?: number; maxLines?: number }
+/** Make a script speakable for any TTS engine (offline): numbers, money, dates, times, units, phone numbers, acronyms. */
+export function prepare(text: string, lang?: 'hi' | 'ur' | 'en', opts?: PrepareOptions): string;
+export function numberToWords(n: number, lang?: 'hi' | 'ur' | 'en', opts?: { system?: 'indian' | 'international' }): string;
+export function yearToWords(year: number, lang?: 'hi' | 'ur' | 'en'): string;
+export function digits(s: string, lang?: 'hi' | 'ur' | 'en'): string;
+export function splitCues(text: string, opts?: { maxChars?: number; maxLines?: number }): string[];
+export function timeCues(text: string | string[], opts?: CueOptions): Array<{ index: number; start: number; end: number; text: string }>;
+export function toSrt(text: string | string[], opts?: CueOptions): string;
+export function toVtt(text: string | string[], opts?: CueOptions): string;
 export default VoiceChirag;

@@ -2,7 +2,9 @@
 import os
 import requests
 
-__all__ = ["VoiceChirag", "VoiceChiragError"]
+from .text import prepare, number_to_words, year_to_words, digits, split_cues, time_cues, to_srt, to_vtt  # offline, no key
+
+__all__ = ["VoiceChirag", "VoiceChiragError", "prepare", "number_to_words", "year_to_words", "digits", "split_cues", "time_cues", "to_srt", "to_vtt"]
 BASE = "https://aichirag.com/api/v1"
 
 

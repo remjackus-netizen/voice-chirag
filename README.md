@@ -8,11 +8,11 @@
 
 Natural voices for YouTube, Reels, audiobooks, edtech, news and voice apps. Every clip comes with subtitles and a licence anyone can verify.
 
-[Website](https://aichirag.com) · [Get an API key](https://aichirag.com/account#api) · [Quick start](#quick-start) · [API docs](https://aichirag.com/developers) · [Pricing](#pricing) · [Free booklet](https://aichirag.com/pustika/en)
+[Website](https://aichirag.com) · [Get an API key](https://aichirag.com/account#api) · [Quick start](#quick-start) · [Free offline helpers](#offline-helpers) · [API docs](https://aichirag.com/developers) · [Pricing](#pricing) · [Free booklet](https://aichirag.com/pustika/en)
 
 **English** · [हिंदी](README.hi.md) · [اردو](README.ur.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [العربية](README.ar.md) · [Español](README.es.md) · [Français](README.fr.md)
 
-[![License: MIT](https://img.shields.io/badge/SDK%20license-MIT-1D1A47)](LICENSE) [![Release](https://img.shields.io/github/v/release/remjackus-netizen/voice-chirag?color=1D1A47&label=release)](https://github.com/remjackus-netizen/voice-chirag/releases) [![Languages](https://img.shields.io/badge/languages-14-E8932A)](#hear-it-first) [![Free test](https://img.shields.io/badge/free%20test-10%2C000%20characters-1D1A47)](https://aichirag.com/account#api) [![Credits from ₹199](https://img.shields.io/badge/credits-from%20%E2%82%B9199-E8932A)](#pricing)
+[![Tests](https://github.com/remjackus-netizen/voice-chirag/actions/workflows/test.yml/badge.svg)](https://github.com/remjackus-netizen/voice-chirag/actions/workflows/test.yml) [![License: MIT](https://img.shields.io/badge/SDK%20license-MIT-1D1A47)](LICENSE) [![Release](https://img.shields.io/github/v/release/remjackus-netizen/voice-chirag?color=1D1A47&label=release)](https://github.com/remjackus-netizen/voice-chirag/releases) [![Languages](https://img.shields.io/badge/languages-14-E8932A)](#hear-it-first) [![Free test](https://img.shields.io/badge/free%20test-10%2C000%20characters-1D1A47)](https://aichirag.com/account#api) [![Credits from ₹199](https://img.shields.io/badge/credits-from%20%E2%82%B9199-E8932A)](#pricing)
 
 <br>
 
@@ -150,6 +150,56 @@ The reply holds the audio URL, the SRT, the licence id and the characters left. 
 <summary><b>No code</b> · in the browser</summary>
 
 Open [Voice Chirag Studio](https://aichirag.com/studio), sign in with Google and make 30 minutes of voice a month for free. Long scripts and whole books go through **Chapters** in the Studio.
+</details>
+
+<a id="offline-helpers"></a>
+
+## Free offline helpers, for any TTS engine
+
+TTS voices stumble on `₹1,50,000`, `15/08/2026`, `10:30 बजे`, `GST` or a phone number. `prepare()` turns them into words a voice reads correctly, in **Hindi, Urdu and Indian English**, with Indian lakh and crore. It runs on your machine, needs no API key and works with any engine: Voice Chirag, Google, Azure, Piper, Coqui or your own model. `toSrt()` makes subtitles from the same script and the length of your audio.
+
+```js
+import { prepare, toSrt } from 'voice-chirag';
+
+prepare('आज 15/08/2026 को 10:30 बजे ₹1,50,000 का GST भरना है।');
+// आज पंद्रह अगस्त दो हज़ार छब्बीस को दस बजकर तीस मिनट एक लाख पचास हज़ार रुपये का जी एस टी भरना है।
+
+prepare('سال 1947 میں UPI نہیں تھا۔', 'ur');   // سال انیس سو سینتالیس میں یو پی آئی نہیں تھا۔
+prepare('Call 9876543210 by 7:00, budget ₹2.5 crore.', 'en');
+// Call nine eight seven six five four three two one zero by seven o'clock, budget two point five crore rupees.
+
+const srt = toSrt(script, { duration: 63.5 });   // seconds of your audio
+```
+
+```python
+from voice_chirag import prepare, to_srt
+prepare("कीमत ₹10.50, छूट 12.5% और दूरी 5 km")  # कीमत दस रुपये पचास पैसे, छूट बारह दशमलव पाँच प्रतिशत और दूरी पाँच किलोमीटर
+```
+
+```bash
+npx voice-chirag prep "मीटिंग 9:00 बजे, बजट ₹2.5 लाख" --lang hi
+npx voice-chirag srt --file script.txt --duration 63.5 > script.srt      # or --vtt
+python -m voice_chirag prep --file script.txt --lang ur > ready.txt
+```
+
+<details>
+<summary>What it handles</summary>
+
+| In your script | Hindi | Urdu | English |
+|---|---|---|---|
+| Numbers, Indian or Western commas | ✓ up to 99 arab | ✓ | ✓ lakh/crore, or million with `system: 'international'` |
+| Decimals, percents | ✓ | ✓ | ✓ |
+| Money: ₹, Rs., रु., $, €, £, paise and cents, ₹2.5 लाख | ✓ | ✓ | ✓ |
+| Dates (15/08/2026) and years (सन 1947, 2020-2025) | ✓ | ✓ | ✓ |
+| Times (10:30, 9:00 बजे) | ✓ | ✓ | ✓ |
+| Phone numbers and 10+ digit numbers, digit by digit | ✓ | ✓ | ✓ |
+| Units: km, km/h, kg, cm, ml, °C, GB | ✓ | ✓ | ✓ |
+| English acronyms: GST → जी एस टी, NASA → नासा, 5G | ✓ | ✓ | (left as is) |
+| Devanagari, Urdu and other Indian digits (१२५, ۱۲۳) | ✓ | ✓ | ✓ |
+| Links, emails, emoji, hashtags, Dr., Mr., etc. | ✓ | ✓ | ✓ |
+| Your own words first: `{ dict: { 'AI Chirag': 'एआई चिराग़' } }` | ✓ | ✓ | ✓ |
+
+The JavaScript and Python versions follow the same rules and are checked against the same [test cases](tests/cases.json). Marathi, Bengali, Tamil and the other languages are open for contributors: see [CONTRIBUTING.md](CONTRIBUTING.md#add-a-language-to-the-offline-helpers).
 </details>
 
 ## What you can build

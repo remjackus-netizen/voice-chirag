@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.0 · December 2026
+
+- New, free and offline: `prepare()` makes any script speakable for any TTS engine in Hindi, Urdu and Indian English. It reads numbers with lakh and crore, money with paise, dates, years, times, percents, units, phone numbers, English acronyms and Indian digits, and takes your own word list.
+- New: `toSrt()`, `toVtt()`, `splitCues()` and `timeCues()` make subtitles from a script and the length of the audio.
+- Command line: `voice-chirag prep` and `voice-chirag srt` (JavaScript), `python -m voice_chirag prep|srt` (Python). No API key needed.
+- JavaScript and Python share one test file (`tests/cases.json`), run on every push.
+
 ## 0.1.1 · December 2026
 
 - Releases now publish to npm through trusted publishing (no stored token) and carry provenance.

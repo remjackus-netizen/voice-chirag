@@ -12,7 +12,7 @@ YouTube, Reels, audiobook, पढ़ाई, ख़बरों और voice apps
 
 [English](README.md) · **हिंदी** · [اردو](README.ur.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [العربية](README.ar.md) · [Español](README.es.md) · [Français](README.fr.md)
 
-[![License: MIT](https://img.shields.io/badge/SDK%20license-MIT-1D1A47)](LICENSE) [![Release](https://img.shields.io/github/v/release/remjackus-netizen/voice-chirag?color=1D1A47&label=release)](https://github.com/remjackus-netizen/voice-chirag/releases) [![Languages](https://img.shields.io/badge/languages-14-E8932A)](#hear-it-first) [![Free test](https://img.shields.io/badge/free%20test-10%2C000%20characters-1D1A47)](https://aichirag.com/account#api) [![Credits from ₹199](https://img.shields.io/badge/credits-from%20%E2%82%B9199-E8932A)](#pricing)
+[![Tests](https://github.com/remjackus-netizen/voice-chirag/actions/workflows/test.yml/badge.svg)](https://github.com/remjackus-netizen/voice-chirag/actions/workflows/test.yml) [![License: MIT](https://img.shields.io/badge/SDK%20license-MIT-1D1A47)](LICENSE) [![Release](https://img.shields.io/github/v/release/remjackus-netizen/voice-chirag?color=1D1A47&label=release)](https://github.com/remjackus-netizen/voice-chirag/releases) [![Languages](https://img.shields.io/badge/languages-14-E8932A)](#hear-it-first) [![Free test](https://img.shields.io/badge/free%20test-10%2C000%20characters-1D1A47)](https://aichirag.com/account#api) [![Credits from ₹199](https://img.shields.io/badge/credits-from%20%E2%82%B9199-E8932A)](#pricing)
 
 <br>
 
@@ -159,6 +159,26 @@ curl -X POST https://aichirag.com/api/v1/tts \
 
 [Voice Chirag Studio](https://aichirag.com/studio) खोलिए, Google से login कीजिए और हर महीने 30 मिनट की आवाज़ मुफ़्त बनाइए। लंबी script या पूरी किताब Studio के **Chapters** से बनती है।
 </details>
+
+<a id="offline-helpers"></a>
+
+## मुफ़्त offline helpers, किसी भी TTS के साथ
+
+TTS आवाज़ें अक्सर `₹1,50,000`, `15/08/2026`, `10:30 बजे`, `GST` या phone नंबर पर अटक जाती हैं। `prepare()` इन्हें ऐसे शब्दों में बदल देता है जिन्हें आवाज़ सही पढ़े: **हिंदी, उर्दू और Indian English** में, लाख और करोड़ के साथ। यह आपके computer पर चलता है, इसमें API key नहीं लगती, और यह किसी भी engine के साथ चलता है। `toSrt()` उसी script और audio की लंबाई से subtitles बना देता है।
+
+```js
+import { prepare, toSrt } from 'voice-chirag';
+prepare('आज 15/08/2026 को 10:30 बजे ₹1,50,000 का GST भरना है।');
+// आज पंद्रह अगस्त दो हज़ार छब्बीस को दस बजकर तीस मिनट एक लाख पचास हज़ार रुपये का जी एस टी भरना है।
+```
+
+```bash
+npx voice-chirag prep "मीटिंग 9:00 बजे, बजट ₹2.5 लाख" --lang hi
+npx voice-chirag srt --file script.txt --duration 63.5 > script.srt
+python -m voice_chirag prep --file script.txt --lang ur > ready.txt
+```
+
+मराठी, बांग्ला, तमिल और बाक़ी भाषाएँ जोड़ने में आप मदद कर सकते हैं: [CONTRIBUTING.md](CONTRIBUTING.md#add-a-language-to-the-offline-helpers) देखिए।
 
 <a id="what-you-can-build"></a>
 
