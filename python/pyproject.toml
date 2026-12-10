@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voice-chirag"
+version = "0.1.0"
+description = "Official client for the Voice Chirag text-to-speech API: commercially licensed AI voiceovers in Hindi, Urdu, English and 11 more languages."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+dependencies = ["requests>=2.25"]
+keywords = ["tts", "text-to-speech", "hindi", "urdu", "voiceover", "indian languages"]
+[project.urls]
+Homepage = "https://aichirag.com/developers"
