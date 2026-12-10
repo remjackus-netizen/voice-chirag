@@ -214,6 +214,16 @@ Hiciste un tutorial o un video con Voice Chirag? [Abre un issue](https://github.
 - **[Revisión de canal](https://aichirag.com/grow):** el progreso de tu canal hacia la monetización, con consejos.
 - **[Libro gratuito](https://aichirag.com/pustika/es):** cada función explicada, en 14 idiomas.
 
+<a id="team"></a>
+
+## Equipo
+
+<table>
+<tr>
+<td align="center" width="260"><a href="https://aichirag.com"><img src="assets/logo.png" alt="Emmanova Digital" width="72"></a><br><b>Emmanova Digital</b><br><sub>Creadores de AI Chirag y Voice Chirag</sub><br><sub>India</sub><br><a href="https://aichirag.com">aichirag.com</a> · <a href="mailto:contact@emmanovadigital.com">Email</a></td>
+</tr>
+</table>
+
 <a id="licence"></a>
 
 ## Licencia y uso responsable

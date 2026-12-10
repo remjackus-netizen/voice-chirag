@@ -214,6 +214,16 @@ You can also use the minutes of a Voice Chirag plan; credits are used first. The
 - **[Channel check](https://aichirag.com/grow):** monetisation کی طرف آپ کے چینل کی پیشرفت، مشورے کے ساتھ۔
 - **[Free booklet](https://aichirag.com/pustika/ur):** ہر فیچر 14 زبانوں میں بیان کردہ۔
 
+<a id="team"></a>
+
+## ٹیم
+
+<table>
+<tr>
+<td align="center" width="260"><a href="https://aichirag.com"><img src="assets/logo.png" alt="Emmanova Digital" width="72"></a><br><b>Emmanova Digital</b><br><sub>AI Chirag اور Voice Chirag بنانے والی کمپنی</sub><br><sub>India</sub><br><a href="https://aichirag.com">aichirag.com</a> · <a href="mailto:contact@emmanovadigital.com">Email</a></td>
+</tr>
+</table>
+
 <a id="licence"></a>
 
 ## لائسنس اور ذمہ دارانہ استعمال

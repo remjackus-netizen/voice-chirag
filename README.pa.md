@@ -214,6 +214,16 @@ Voice Chirag ਨਾਲ ਇੱਕ ਟਿਊਟੋਰਿਅਲ ਜਾਂ ਵੀਡ
 - **[ਚੈਨਲ ਚੈੱਕ](https://aichirag.com/grow):** ਮੁਦਰੀਕਰਣ ਵੱਲ ਤੁਹਾਡੀ ਚੈਨਲ ਦੀ ਪ੍ਰਗਤੀ, ਸਲਾਹ ਨਾਲ।
 - **[ਮੁਫ਼ਤ ਬੁਕਲੇਟ](https://aichirag.com/pustika/pa):** ਹਰੇਕ ਵਿਸ਼ੇਸ਼ਤਾ 14 ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਸਮਝਾਈ ਗਈ ਹੈ।
 
+<a id="team"></a>
+
+## ਟੀਮ
+
+<table>
+<tr>
+<td align="center" width="260"><a href="https://aichirag.com"><img src="assets/logo.png" alt="Emmanova Digital" width="72"></a><br><b>Emmanova Digital</b><br><sub>AI Chirag ਅਤੇ Voice Chirag ਬਣਾਉਣ ਵਾਲੀ ਕੰਪਨੀ</sub><br><sub>India</sub><br><a href="https://aichirag.com">aichirag.com</a> · <a href="mailto:contact@emmanovadigital.com">Email</a></td>
+</tr>
+</table>
+
 <a id="licence"></a>
 
 ## ਲਾਇਸੈਂਸ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰ ਵਰਤੋਂ

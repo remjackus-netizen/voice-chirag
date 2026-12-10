@@ -214,6 +214,16 @@ Voice Chirag உடன் ஒரு பயிற்சி அல்லது வ
 - **[சேனல் சரிபார்ப்பு](https://aichirag.com/grow):** பணமாக்குதலை நோக்கி உங்கள் சேனலின் முன்னேற்றம், ஆலோசனைகளுடன்.
 - **[இலவச கையேடு](https://aichirag.com/pustika/ta):** 14 மொழிகளில் ஒவ்வொரு அம்சமும் விளக்கப்பட்டுள்ளது.
 
+<a id="team"></a>
+
+## குழு
+
+<table>
+<tr>
+<td align="center" width="260"><a href="https://aichirag.com"><img src="assets/logo.png" alt="Emmanova Digital" width="72"></a><br><b>Emmanova Digital</b><br><sub>AI Chirag மற்றும் Voice Chirag உருவாக்கிய நிறுவனம்</sub><br><sub>India</sub><br><a href="https://aichirag.com">aichirag.com</a> · <a href="mailto:contact@emmanovadigital.com">Email</a></td>
+</tr>
+</table>
+
 <a id="licence"></a>
 
 ## உரிமம் மற்றும் பொறுப்பான பயன்பாடு

@@ -196,6 +196,16 @@ Made a tutorial or a video with Voice Chirag? [Open an issue](https://github.com
 - **[Channel check](https://aichirag.com/grow):** your channel's progress towards monetisation, with advice.
 - **[Free booklet](https://aichirag.com/pustika/en):** every feature explained, in 14 languages.
 
+<a id="team"></a>
+
+## Team
+
+<table>
+<tr>
+<td align="center" width="260"><a href="https://aichirag.com"><img src="https://raw.githubusercontent.com/remjackus-netizen/voice-chirag/main/assets/logo.png" alt="Emmanova Digital" width="72"></a><br><b>Emmanova Digital</b><br><sub>Maker of AI Chirag and Voice Chirag</sub><br><sub>India</sub><br><a href="https://aichirag.com">aichirag.com</a> · <a href="mailto:contact@emmanovadigital.com">Email</a></td>
+</tr>
+</table>
+
 ## Licence and responsible use
 
 This SDK is [MIT licensed](https://github.com/remjackus-netizen/voice-chirag/blob/main/LICENSE). The voices are a paid service of [AI Chirag](https://aichirag.com), run by Emmanova Digital, India, under its [terms](https://aichirag.com/terms). Generated audio may be used commercially under those terms; free-plan audio needs the credit line "Voice: Voice Chirag — aichirag.com".

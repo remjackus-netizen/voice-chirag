@@ -214,6 +214,16 @@ Voice Chirag से कोई tutorial या video बनाया है? [य
 - **[Channel की जाँच](https://aichirag.com/grow):** आपका channel कमाई (monetisation) से कितना दूर है, और आगे क्या करें।
 - **[मुफ़्त पुस्तिका](https://aichirag.com/pustika):** हर feature की आसान जानकारी, 14 भाषाओं में।
 
+<a id="team"></a>
+
+## टीम
+
+<table>
+<tr>
+<td align="center" width="260"><a href="https://aichirag.com"><img src="assets/logo.png" alt="Emmanova Digital" width="72"></a><br><b>Emmanova Digital</b><br><sub>AI Chirag और Voice Chirag बनाने वाली कंपनी</sub><br><sub>India</sub><br><a href="https://aichirag.com">aichirag.com</a> · <a href="mailto:contact@emmanovadigital.com">Email</a></td>
+</tr>
+</table>
+
 <a id="licence"></a>
 
 ## Licence और सही इस्तेमाल

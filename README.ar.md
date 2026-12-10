@@ -214,6 +214,16 @@ curl -X POST https://aichirag.com/api/v1/tts \
 - **[فحص القناة](https://aichirag.com/grow):** تقدم قناتك نحو تحقيق الدخل، مع النصائح.
 - **[كتيب مجاني](https://aichirag.com/pustika/ar):** كل ميزة مشروحة، بـ 14 لغة.
 
+<a id="team"></a>
+
+## الفريق
+
+<table>
+<tr>
+<td align="center" width="260"><a href="https://aichirag.com"><img src="assets/logo.png" alt="Emmanova Digital" width="72"></a><br><b>Emmanova Digital</b><br><sub>الشركة المطوِّرة لـ AI Chirag و Voice Chirag</sub><br><sub>India</sub><br><a href="https://aichirag.com">aichirag.com</a> · <a href="mailto:contact@emmanovadigital.com">Email</a></td>
+</tr>
+</table>
+
 <a id="licence"></a>
 
 ## الترخيص والاستخدام المسؤول

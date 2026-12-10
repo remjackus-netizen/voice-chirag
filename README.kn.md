@@ -214,6 +214,16 @@ curl -X POST https://aichirag.com/api/v1/tts \
 - **[ಚಾನೆಲ್ ಪರಿಶೀಲನೆ](https://aichirag.com/grow):** ಸಲಹೆಯೊಂದಿಗೆ, ಹಣಗಳಿಕೆಯತ್ತ ನಿಮ್ಮ ಚಾನಲ್‌ನ ಪ್ರಗತಿ.
 - **[ಉಚಿತ ಪುಸ್ತಕچہ](https://aichirag.com/pustika/kn):** 14 ಭಾಷೆಗಳಲ್ಲಿ ಪ್ರತಿ ವೈಶಿಷ್ಟ್ಯವನ್ನು ವಿವರಿಸಲಾಗಿದೆ.
 
+<a id="team"></a>
+
+## ತಂಡ
+
+<table>
+<tr>
+<td align="center" width="260"><a href="https://aichirag.com"><img src="assets/logo.png" alt="Emmanova Digital" width="72"></a><br><b>Emmanova Digital</b><br><sub>AI Chirag ಮತ್ತು Voice Chirag ರೂಪಿಸಿದ ಸಂಸ್ಥೆ</sub><br><sub>India</sub><br><a href="https://aichirag.com">aichirag.com</a> · <a href="mailto:contact@emmanovadigital.com">Email</a></td>
+</tr>
+</table>
+
 <a id="licence"></a>
 
 ## ಪರವಾನಗಿ ಮತ್ತು ಜವಾಬ್ದಾರಿಯುತ ಬಳಕೆ

@@ -214,6 +214,16 @@ Voice Chirag ഉപയോഗിച്ച് ഒരു ട്യൂട്ടോ�
 - **[ചാനൽ ചെക്ക്](https://aichirag.com/grow):** മോണിറ്റൈസേഷനെക്കുറിച്ചുള്ള നിങ്ങളുടെ ചാനലിന്റെ പുരോഗതി, ഉപദേശങ്ങൾക്കൊപ്പം.
 - **[സൗജന്യ ബുക്ക്‌ലെറ്റ്](https://aichirag.com/pustika/ml):** 14 ഭാഷകളിൽ എല്ലാ ഫീച്ചറുകളും വിശദീകരിച്ചു.
 
+<a id="team"></a>
+
+## ടീം
+
+<table>
+<tr>
+<td align="center" width="260"><a href="https://aichirag.com"><img src="assets/logo.png" alt="Emmanova Digital" width="72"></a><br><b>Emmanova Digital</b><br><sub>AI Chirag, Voice Chirag എന്നിവ നിർമ്മിച്ച സ്ഥാപനം</sub><br><sub>India</sub><br><a href="https://aichirag.com">aichirag.com</a> · <a href="mailto:contact@emmanovadigital.com">Email</a></td>
+</tr>
+</table>
+
 <a id="licence"></a>
 
 ## ലൈസൻസ് & ഉത്തരവാദിത്തമുള്ള ഉപയോഗം
