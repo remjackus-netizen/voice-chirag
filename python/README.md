@@ -156,7 +156,7 @@ Open [Voice Chirag Studio](https://aichirag.com/studio), sign in with Google and
 
 ## Free offline helpers, for any TTS engine
 
-TTS voices stumble on `₹1,50,000`, `15/08/2026`, `10:30 बजे`, `GST` or a phone number. `prepare()` turns them into words a voice reads correctly, in **Hindi, Urdu and Indian English**, with Indian lakh and crore. It runs on your machine, needs no API key and works with any engine: Voice Chirag, Google, Azure, Piper, Coqui or your own model. `toSrt()` makes subtitles from the same script and the length of your audio.
+TTS voices stumble on `₹1,50,000`, `15/08/2026`, `10:30 बजे`, `GST` or a phone number. `prepare()` turns them into words a voice reads correctly, in **Hindi, Urdu and Indian English**, with Indian lakh and crore. It runs on your machine, needs no API key and works with any engine: Voice Chirag, Google, Azure, Piper, Coqui or your own model. `toSrt()` makes subtitles from the same script and the length of your audio, `chunkScript()` cuts a whole book into parts, and `hindiToUrdu()` turns Hindi script into Urdu script.
 
 ```js
 import { prepare, toSrt } from 'voice-chirag';
@@ -181,6 +181,42 @@ npx voice-chirag prep "मीटिंग 9:00 बजे, बजट ₹2.5 ल�
 npx voice-chirag srt --file script.txt --duration 63.5 > script.srt      # or --vtt
 python -m voice_chirag prep --file script.txt --lang ur > ready.txt
 ```
+
+
+<a id="long-scripts"></a>
+
+### Long scripts and whole books: `chunkScript()`
+
+A TTS request takes a few thousand characters at a time. `chunkScript()` cuts a long script or a book into parts that fit. It splits first at chapter headings (`# Heading`, `अध्याय 1`, `Chapter 2`, `باب 3`), then at paragraphs, then at sentences, so no part stops in the middle of a sentence. Parts in a chapter come out about the same size, and each chapter's title stays with its text.
+
+```js
+import { chunkScript } from 'voice-chirag';
+for (const p of chunkScript(book, { maxChars: 4000 })) console.log(p.chapter, p.part, p.text.length);
+```
+
+```bash
+npx voice-chirag chunk --file book.txt --max 4000 --out parts/      # parts/001.txt, 002.txt ...
+python -m voice_chirag chunk --file book.txt --out parts/
+```
+
+<a id="hindi-to-urdu"></a>
+
+### Hindi script to Urdu script: `hindiToUrdu()`
+
+Hindi and Urdu are one spoken language written in two scripts. `hindiToUrdu()` turns a script written in Devanagari into Urdu script, so the same story can go to an Urdu voice or an Urdu reader. It writes postpositions apart as Urdu does (उसकी → اس کی), splits the future tense (चलेंगे → چلیں گے), and knows the usual spelling of common Arabic and Persian words (मेहनत → محنت, सही → صحیح, फ़ैसला → فیصلہ).
+
+```js
+import { hindiToUrdu } from 'voice-chirag';
+hindiToUrdu('यह कहानी है मेहनत, भरोसे और सही समय पर लिए गए फ़ैसलों की।');
+// یہ کہانی ہے محنت، بھروسے اور صحیح سمے پر لیے گئے فیصلوں کی۔
+```
+
+```bash
+npx voice-chirag urdu --file hindi.txt > urdu.txt
+python -m voice_chirag urdu "उसकी बहन स्कूल गई।"     # اس کی بہن اسکول گئی۔
+```
+
+It is a rule-based draft, not a dictionary of every word: a word it does not know is spelled the way it sounds, which is not always how Urdu writes it. Have an Urdu reader check anything you publish, and add your own spellings with `{ dict: { 'चिराग़': 'چراغ' } }`. Urdu to Hindi is not offered, because Urdu script leaves out short vowels.
 
 <details>
 <summary>What it handles</summary>

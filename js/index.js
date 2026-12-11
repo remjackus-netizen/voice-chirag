@@ -42,4 +42,5 @@ export class VoiceChirag {
 
 export default VoiceChirag;
 // Offline helpers, no API key needed: speakable text and subtitles for any TTS engine.
-export { prepare, numberToWords, yearToWords, digits, splitCues, timeCues, toSrt, toVtt } from './text.js';
+export { prepare, numberToWords, yearToWords, digits, splitCues, timeCues, toSrt, toVtt, chunkScript } from './text.js';
+export { hindiToUrdu, URDU_WORDS } from './urdu.js';

@@ -289,3 +289,67 @@ export function toSrt(text, opts = {}) {
 export function toVtt(text, opts = {}) {
   return 'WEBVTT\n\n' + timeCues(text, opts).map((c) => `${stamp(c.start, '.')} --> ${stamp(c.end, '.')}\n${c.text}\n`).join('\n');
 }
+
+// ---------------------------------------------------------------- long scripts
+
+const HEADING = /^\s*(?:#{1,6}\s+\S.*|(?:अध्याय|भाग|Chapter|CHAPTER|Part|PART|باب|حصہ)\s*[\d०-९۰-۹IVXLCivxlc]+(?![\p{L}\p{M}]).*)$/u;
+
+// Units = paragraphs; a paragraph longer than max becomes sentences, a sentence longer than max becomes word runs.
+function units(body, max) {
+  const out = [];
+  body.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean).forEach((para, pi) => {
+    const pieces = para.length <= max ? [para] : para.split(SENT).map((x) => x.trim()).filter(Boolean).flatMap((x) => (x.length <= max ? [x] : hardSplit(x, max)));
+    pieces.forEach((text, k) => out.push({ text, join: k === 0 && pi > 0 ? '\n\n' : ' ' }));
+  });
+  return out;
+}
+function hardSplit(s, max) {
+  const out = [];
+  let cur = '';
+  for (const w of s.split(/\s+/)) {
+    if (w.length > max) { if (cur) out.push(cur); for (let i = 0; i < w.length; i += max) out.push(w.slice(i, i + max)); cur = ''; continue; }
+    if (cur && cur.length + 1 + w.length > max) { out.push(cur); cur = w; } else cur = cur ? cur + ' ' + w : w;
+  }
+  if (cur) out.push(cur);
+  return out;
+}
+// Fill parts to an even size: the section's length divided into as few parts as maxChars allows.
+function pack(us, max) {
+  const total = us.reduce((a, u) => a + u.text.length + 1, 0);
+  const target = Math.min(max, Math.ceil(total / Math.ceil(total / max)) + 40);
+  const out = [];
+  let cur = '';
+  for (const u of us) {
+    const next = cur ? cur + u.join + u.text : u.text;
+    if (cur && next.length > target) { out.push(cur); cur = u.text; } else cur = next;
+  }
+  if (cur) out.push(cur);
+  return out;
+}
+
+/**
+ * Cut a long script or a whole book into parts a TTS request can take.
+ * Splits at chapter headings (# Heading, अध्याय 1, Chapter 2, باب 3), then paragraphs, then sentences;
+ * never inside a sentence unless one sentence alone is longer than maxChars.
+ * @returns {Array<{ chapter: number, title: string|null, part: number, text: string }>}
+ */
+export function chunkScript(text, { maxChars = 4000, keepTitles = true } = {}) {
+  if (maxChars < 50) throw new Error('chunkScript: maxChars must be at least 50');
+  const sections = [];
+  let cur = { title: null, lines: [] };
+  for (const line of String(text).replace(/\r\n?/g, '\n').split('\n')) {
+    if (line.trim().length <= 80 && HEADING.test(line)) { // a heading is one short line
+      if (cur.title || cur.lines.join('').trim()) sections.push(cur);
+      cur = { title: line.replace(/^\s*#{1,6}\s+/, '').trim(), lines: [] };
+    } else cur.lines.push(line);
+  }
+  if (cur.title || cur.lines.join('').trim()) sections.push(cur);
+  const out = [];
+  sections.forEach((s, i) => {
+    let body = s.lines.join('\n').trim();
+    if (keepTitles && s.title) body = body ? `${s.title}\n\n${body}` : s.title;
+    if (!body) return;
+    pack(units(body, maxChars), maxChars).forEach((t, j) => out.push({ chapter: i + 1, title: s.title, part: j + 1, text: t }));
+  });
+  return out;
+}

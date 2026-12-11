@@ -4,12 +4,12 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "voice-chirag"
-version = "0.2.0"
-description = "Voice Chirag TTS API client, plus offline helpers for any TTS engine: speakable Hindi, Urdu and Indian English text (numbers, money, dates, acronyms) and SRT/VTT subtitles."
+version = "0.3.0"
+description = "Voice Chirag TTS API client, plus offline helpers for any TTS engine: speakable Hindi, Urdu and Indian English text, SRT/VTT subtitles, long-script splitting and Hindi-to-Urdu script conversion."
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.10"
 dependencies = ["requests>=2.25"]
-keywords = ["tts", "text-to-speech", "hindi", "urdu", "voiceover", "indian languages", "text normalization", "number to words", "srt", "subtitles"]
+keywords = ["tts", "text-to-speech", "hindi", "urdu", "voiceover", "indian languages", "text normalization", "number to words", "srt", "subtitles", "transliteration", "hindi to urdu"]
 [project.urls]
 Homepage = "https://aichirag.com/developers"

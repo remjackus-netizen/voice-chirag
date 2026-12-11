@@ -5,6 +5,7 @@ Thank you for helping. This repository holds the open-source clients for the Voi
 ## Good first contributions
 
 - A new language or a missing rule in the offline helpers (see below).
+- Urdu spellings for the Hindi-to-Urdu word list (`RAW_WORDS` in `js/urdu.js` and `URDU_WORDS` in `python/voice_chirag/urdu.py`): add the word to both, with a test line in `tests/cases.json`.
 - Examples for new uses: n8n or Make workflows, a WhatsApp bot, a video pipeline, a Go or PHP snippet.
 - Fixes to the clients, clearer error messages, better types.
 - Corrections to a README translation in your language. Each language has its own file, such as `README.ta.md`.

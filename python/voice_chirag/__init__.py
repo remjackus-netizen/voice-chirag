@@ -2,9 +2,10 @@
 import os
 import requests
 
-from .text import prepare, number_to_words, year_to_words, digits, split_cues, time_cues, to_srt, to_vtt  # offline, no key
+from .text import prepare, number_to_words, year_to_words, digits, split_cues, time_cues, to_srt, to_vtt, chunk_script  # offline, no key
+from .urdu import hindi_to_urdu, URDU_WORDS
 
-__all__ = ["VoiceChirag", "VoiceChiragError", "prepare", "number_to_words", "year_to_words", "digits", "split_cues", "time_cues", "to_srt", "to_vtt"]
+__all__ = ["VoiceChirag", "VoiceChiragError", "prepare", "number_to_words", "year_to_words", "digits", "split_cues", "time_cues", "to_srt", "to_vtt", "chunk_script", "hindi_to_urdu", "URDU_WORDS"]
 BASE = "https://aichirag.com/api/v1"
 
 

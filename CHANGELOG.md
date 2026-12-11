@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0 · December 2026
+
+- New: `chunkScript()` cuts a long script or a whole book into parts a TTS request can take, at chapter headings, then paragraphs, then sentences, with parts of even size. Command line: `chunk --file book.txt --out parts/`.
+- New: `hindiToUrdu()` turns Hindi (Devanagari) script into Urdu script, with Urdu word breaks (उसकी → اس کی, चलेंगे → چلیں گے) and the usual spelling of common Arabic and Persian words. Command line: `urdu --file hindi.txt`.
+- Both run offline, need no API key and follow the same rules in JavaScript and Python (shared tests, 108 cases).
+
 ## 0.2.0 · December 2026
 
 - New, free and offline: `prepare()` makes any script speakable for any TTS engine in Hindi, Urdu and Indian English. It reads numbers with lakh and crore, money with paise, dates, years, times, percents, units, phone numbers, English acronyms and Indian digits, and takes your own word list.

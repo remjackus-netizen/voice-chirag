@@ -1,7 +1,7 @@
 {
   "name": "voice-chirag",
-  "version": "0.2.0",
-  "description": "Voice Chirag TTS API client, plus offline helpers for any TTS engine: speakable Hindi, Urdu and Indian English text (numbers, money, dates, acronyms) and SRT/VTT subtitles.",
+  "version": "0.3.0",
+  "description": "Voice Chirag TTS API client, plus offline helpers for any TTS engine: speakable Hindi, Urdu and Indian English text, SRT/VTT subtitles, long-script splitting and Hindi-to-Urdu script conversion.",
   "type": "module",
   "main": "index.js",
   "types": "index.d.ts",
@@ -12,6 +12,7 @@
     "index.js",
     "index.d.ts",
     "text.js",
+    "urdu.js",
     "bin",
     "README.md",
     "LICENSE"
@@ -34,7 +35,11 @@
     "subtitles",
     "lakh crore",
     "ai voice",
-    "elevenlabs alternative"
+    "elevenlabs alternative",
+    "transliteration",
+    "hindi to urdu",
+    "devanagari",
+    "text chunking"
   ],
   "homepage": "https://aichirag.com/developers",
   "license": "MIT",
@@ -55,7 +60,11 @@
       "types": "./index.d.ts",
       "default": "./text.js"
     },
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./urdu": {
+      "types": "./index.d.ts",
+      "default": "./urdu.js"
+    }
   },
   "scripts": {
     "test": "node ../tests/test.mjs"

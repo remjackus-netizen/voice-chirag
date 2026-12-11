@@ -178,6 +178,19 @@ npx voice-chirag srt --file script.txt --duration 63.5 > script.srt
 python -m voice_chirag prep --file script.txt --lang ur > ready.txt
 ```
 
+
+**लंबी script या पूरी किताब:** `chunkScript()` उसे ऐसे हिस्सों में बाँटता है जो एक TTS request में आ जाएँ। पहले अध्याय, फिर पैरा, फिर वाक्य पर बाँटता है, बीच वाक्य में कभी नहीं।
+
+```bash
+npx voice-chirag chunk --file book.txt --max 4000 --out parts/
+```
+
+**हिंदी लिपि से उर्दू लिपि:** `hindiToUrdu()` देवनागरी में लिखी script को उर्दू लिपि में बदलता है, ताकि वही कहानी उर्दू आवाज़ या उर्दू पाठक तक जा सके। यह नियमों पर चलता है, इसलिए छापने से पहले किसी उर्दू जानने वाले से पढ़वा लीजिए।
+
+```bash
+npx voice-chirag urdu --file hindi.txt > urdu.txt
+```
+
 मराठी, बांग्ला, तमिल और बाक़ी भाषाएँ जोड़ने में आप मदद कर सकते हैं: [CONTRIBUTING.md](CONTRIBUTING.md#add-a-language-to-the-offline-helpers) देखिए।
 
 <a id="what-you-can-build"></a>

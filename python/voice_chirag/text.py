@@ -8,7 +8,7 @@ Same rules and test cases as the JavaScript version (js/text.js). MIT licence.
 import re
 import unicodedata
 
-__all__ = ["prepare", "number_to_words", "digits", "year_to_words", "split_cues", "time_cues", "to_srt", "to_vtt", "LANGS"]
+__all__ = ["prepare", "number_to_words", "digits", "year_to_words", "split_cues", "time_cues", "to_srt", "to_vtt", "chunk_script", "LANGS"]
 
 _W = {
     "hi": dict(
@@ -349,3 +349,92 @@ def to_srt(text, **kw):
 def to_vtt(text, **kw):
     """WebVTT subtitles from a script."""
     return "WEBVTT\n\n" + "\n".join(f"{_stamp(c['start'], '.')} --> {_stamp(c['end'], '.')}\n{c['text']}\n" for c in time_cues(text, **kw))
+
+
+# ---------------------------------------------------------------- long scripts
+
+_HEADING = re.compile(r"^\s*(?:#{1,6}\s+\S.*|(?:अध्याय|भाग|Chapter|CHAPTER|Part|PART|باب|حصہ)\s*[\d०-९۰-۹IVXLCivxlc]+" + _NL_AFTER + r".*)$")
+
+
+def _hard_split(s, mx):
+    out, cur = [], ""
+    for w in s.split():
+        if len(w) > mx:
+            if cur:
+                out.append(cur)
+            out += [w[i:i + mx] for i in range(0, len(w), mx)]
+            cur = ""
+            continue
+        if cur and len(cur) + 1 + len(w) > mx:
+            out.append(cur)
+            cur = w
+        else:
+            cur = cur + " " + w if cur else w
+    if cur:
+        out.append(cur)
+    return out
+
+
+def _units(body, mx):
+    # Units = paragraphs; a paragraph longer than max becomes sentences, a sentence longer than max becomes word runs.
+    out = []
+    paras = [p.strip() for p in re.split(r"\n\s*\n", body) if p.strip()]
+    for pi, para in enumerate(paras):
+        if len(para) <= mx:
+            pieces = [para]
+        else:
+            pieces = []
+            for x in (x.strip() for x in _SENT.split(para)):
+                if x:
+                    pieces += [x] if len(x) <= mx else _hard_split(x, mx)
+        for k, text in enumerate(pieces):
+            out.append((text, "\n\n" if k == 0 and pi > 0 else " "))
+    return out
+
+
+def _pack(us, mx):
+    # Fill parts to an even size: the section's length divided into as few parts as max_chars allows.
+    total = sum(len(t) + 1 for t, _ in us)
+    target = min(mx, -(-total // -(-total // mx)) + 40)
+    out, cur = [], ""
+    for text, join in us:
+        nxt = cur + join + text if cur else text
+        if cur and len(nxt) > target:
+            out.append(cur)
+            cur = text
+        else:
+            cur = nxt
+    if cur:
+        out.append(cur)
+    return out
+
+
+def chunk_script(text, max_chars=4000, keep_titles=True):
+    """Cut a long script or a whole book into parts a TTS request can take.
+
+    Splits at chapter headings (# Heading, अध्याय 1, Chapter 2, باب 3), then paragraphs, then sentences;
+    never inside a sentence unless one sentence alone is longer than max_chars.
+    Returns a list of dicts: chapter, title, part, text.
+    """
+    if max_chars < 50:
+        raise ValueError("chunk_script: max_chars must be at least 50")
+    sections, cur = [], {"title": None, "lines": []}
+    for line in str(text).replace("\r\n", "\n").replace("\r", "\n").split("\n"):
+        if len(line.strip()) <= 80 and _HEADING.match(line):  # a heading is one short line
+            if cur["title"] or "".join(cur["lines"]).strip():
+                sections.append(cur)
+            cur = {"title": re.sub(r"^\s*#{1,6}\s+", "", line).strip(), "lines": []}
+        else:
+            cur["lines"].append(line)
+    if cur["title"] or "".join(cur["lines"]).strip():
+        sections.append(cur)
+    out = []
+    for i, s in enumerate(sections):
+        body = "\n".join(s["lines"]).strip()
+        if keep_titles and s["title"]:
+            body = f"{s['title']}\n\n{body}" if body else s["title"]
+        if not body:
+            continue
+        for j, t in enumerate(_pack(_units(body, max_chars), max_chars)):
+            out.append({"chapter": i + 1, "title": s["title"], "part": j + 1, "text": t})
+    return out

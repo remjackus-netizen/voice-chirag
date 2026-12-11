@@ -19,4 +19,9 @@ export function splitCues(text: string, opts?: { maxChars?: number; maxLines?: n
 export function timeCues(text: string | string[], opts?: CueOptions): Array<{ index: number; start: number; end: number; text: string }>;
 export function toSrt(text: string | string[], opts?: CueOptions): string;
 export function toVtt(text: string | string[], opts?: CueOptions): string;
+/** Cut a long script or book into parts a TTS request can take: chapter headings, then paragraphs, then sentences. */
+export function chunkScript(text: string, opts?: { maxChars?: number; keepTitles?: boolean }): Array<{ chapter: number; title: string | null; part: number; text: string }>;
+/** Hindi (Devanagari) to Urdu script, rule-based with a common-word list. Have an Urdu reader check published text. */
+export function hindiToUrdu(text: string, opts?: { dict?: Record<string, string>; digits?: 'urdu' | 'latin' }): string;
+export const URDU_WORDS: Record<string, string>;
 export default VoiceChirag;
