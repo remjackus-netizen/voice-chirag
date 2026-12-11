@@ -5,6 +5,7 @@ name: Publish
 on:
   release:
     types: [published]
+  workflow_dispatch: # manual run, if a release event did not start it
 permissions:
   contents: read
 jobs:
