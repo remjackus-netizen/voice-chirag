@@ -183,6 +183,8 @@ python -m voice_chirag prep --file script.txt --lang ur > ready.txt
 ```
 
 
+> The story behind these helpers: [How I made TTS read ₹1,50,000 correctly in Hindi, and open-sourced it](https://dev.to/remjackusnetizen/how-i-made-tts-read-150000-correctly-in-hindi-and-open-sourced-it-4l08) (DEV Community).
+
 <a id="long-scripts"></a>
 
 ### Long scripts and whole books: `chunkScript()`

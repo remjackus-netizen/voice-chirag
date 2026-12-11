@@ -179,6 +179,8 @@ python -m voice_chirag prep --file script.txt --lang ur > ready.txt
 ```
 
 
+> इन tools के बनने की कहानी: [How I made TTS read ₹1,50,000 correctly in Hindi, and open-sourced it](https://dev.to/remjackusnetizen/how-i-made-tts-read-150000-correctly-in-hindi-and-open-sourced-it-4l08) (DEV Community, English में)।
+
 **लंबी script या पूरी किताब:** `chunkScript()` उसे ऐसे हिस्सों में बाँटता है जो एक TTS request में आ जाएँ। पहले अध्याय, फिर पैरा, फिर वाक्य पर बाँटता है, बीच वाक्य में कभी नहीं।
 
 ```bash
